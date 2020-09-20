@@ -44,7 +44,7 @@ Not Found
 
 |          |Descrição:       |Exemplo:          |
 |----------|:---------------:|:----------------:|
-| id       |ID do Bot Discord|274289097689006080|
+| id       |ID do Bot Discord|389917977862078484|
 
 ##### Saída:
 * Código: `404` (Saída ocorre quando a é invalida ou o bot não foi cadastrado na Zuraaa!)
