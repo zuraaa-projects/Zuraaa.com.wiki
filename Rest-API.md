@@ -52,7 +52,7 @@ Not Found
 Not Found
 ``` 
 
-* Código: `200` (Usuário encontrado e dados fornecidos)
+* Código: `200` (Bot encontrado e dados fornecidos)
 
 |                    |Type:      |Descrição:                                                 |
 |--------------------|:---------:|:---------------------------------------------------------:|
