@@ -2,7 +2,8 @@
 Aqui você encontra as informações para desenvolver com as ferramentas do [Zuraaa!](https://zuraaa.com)
 
 
-### Documentação da API
+### Documentação da API:
+- [API Rest](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Rest-API)
 
 
 ### Projetos da comunidade:
