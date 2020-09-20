@@ -1,5 +1,7 @@
 Na API Rest você poderá obter os dados públicos do Zuraaa! 
 
+> Os Types marcados com `?` podem vim nulos ou não definidos
+
 ### Url base da API:
 * https://zuraaa.com/api
 
@@ -68,13 +70,14 @@ Not Found
 | details.tags|String[]|Categorias do bot|
 | details.otherOwners|String[]|Id dos demais donos do bot|
 | details.prefix|String|Prefixo do Bot|
-| details.customInviteLink| String| Link customizado para a pagina do bot|
+| details.customInviteLink| String| Link customizado para o convite do bot|
 | details.library| String| Biblioteca que o bot foi programado|
 | details.shortDescription| String|Descrição curta do bot|
 | details.longDescription| String?| Descrição longa formatada em MarkDown|
 | details.htmlDescription| String| Descrição longa formatada em HTML|
 | details.website| String| Site do bot|
 | details.supportServer| String| Id do convite do Discord|
+| details.customURL| String? | Url customiza da pagina do Bot
 | votes| Object| Votos que o bot possui|
 | votes.current| Int| Numero atual dos votos do bot|
 | votes.voteslog| String[]| Id das pessoas que votaram a partir de 19/09/2020|
