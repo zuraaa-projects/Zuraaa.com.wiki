@@ -1,6 +1,6 @@
 Na API Rest você poderá obter os dados públicos do Zuraaa! 
 
-> Os Types marcados com `?` podem vim nulos ou não definidos
+> Os Types marcados com `?` podem vim nulos ou não estar presente
 
 ### Url base da API:
 * https://zuraaa.com/api
