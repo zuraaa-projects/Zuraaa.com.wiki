@@ -33,4 +33,49 @@ Not Found
 | details.description| String?   |Biografia do usuário (WIP)                                 |
 | _id                | String    |Id do usuário (O mesmo da url)                             |
 | username           | String    |Nome de usuário do Discord                                 |
-| avatar             | String    |Hash do avatar do discord que esta sendo exibido no Zuraaa!|
+| discriminator      | String    |Tag do usuario no Discord (Ex: #0001)                      |
+| avatar             | String?   |Hash do avatar do discord que esta sendo exibido no Zuraaa!|
+
+#### Pegar dados de um Bot 
+* `GET` https://zuraaa.com/api/bot/{id} 
+
+##### Entradas:
+* URL:
+
+|          |Descrição:       |Exemplo:          |
+|----------|:---------------:|:----------------:|
+| id       |ID do Bot Discord|274289097689006080|
+
+##### Saída:
+* Código: `404` (Saída ocorre quando a é invalida ou o bot não foi cadastrado na Zuraaa!)
+```
+Not Found
+``` 
+
+* Código: `200` (Usuário encontrado e dados fornecidos)
+
+|                    |Type:      |Descrição:                                                 |
+|--------------------|:---------:|:---------------------------------------------------------:|
+| _id| String|Id do usuário (O mesmo da URL)|
+| username|String|Usuário do Bot no Discord|
+| discriminator| String|Tag do usuário no Discord (Ex: #0001)|
+| owner|String|O dono que registrou o bot no Zuraaa!|
+| avatar|String?|Hash do avatar que está sendo exibido no Zuraaa!|
+| status|String|Status da conta do Bot no Discord (WIP)|
+| dates|Object|Datas relacionadas a conta|
+| dates.sent|String|Dia do envio do Bot para o Zuraaa!|
+| details|Object|Informações de exibição do Bot|
+| details.tags|String[]|Categorias do bot|
+| details.otherOwners|String[]|Id dos demais donos do bot|
+| details.prefix|String|Prefixo do Bot|
+| details.customInviteLink| String| Link customizado para a pagina do bot|
+| details.library| String| Biblioteca que o bot foi programado|
+| details.shortDescription| String|Descrição curta do bot|
+| details.longDescription| String?| Descrição longa formatada em MarkDown|
+| details.htmlDescription| String| Descrição longa formatada em HTML|
+| details.website| String| Site do bot|
+| details.supportServer| String| Id do convite do Discord|
+| votes| Object| Votos que o bot possui|
+| votes.current| Int| Numero atual dos votos do bot|
+| votes.voteslog| String[]| Id das pessoas que votaram a partir de 19/09/2020|
+
