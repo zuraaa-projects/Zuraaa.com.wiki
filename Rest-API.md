@@ -40,6 +40,32 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 | discriminator      | String    |Tag do usuario no Discord (Ex: #0001)                      |
 | avatar             | String?   |Hash do avatar do discord que esta sendo exibido no Zuraaa!|
 
+#### Pegar dados de um usuário 
+* `GET` https://zuraaa.com/api/users/{id}/bots
+
+##### Entradas:
+* URL:
+
+|          |Descrição:           |Exemplo:          |
+|----------|:-------------------:|:----------------:|
+| id       |ID do usuário Discord|274289097689006080|
+
+##### Saída:
+* Código: `404` (Saída ocorre quando o usuário da id informada não existe ou não se cadastrou)
+```json
+{
+    "error": "O bot {id} não foi encontrado."
+}
+```
+* Código: `406`(Saída ocorre quando o usuário não possui bots)
+```json
+[]
+```
+
+* Código: `200` (Usuário encontrado e dados fornecidos)
+
+Retorna um Array de [Bots]()
+
 #### Pegar dados de um Bot 
 * `GET` https://zuraaa.com/api/bot/{id} 
 
