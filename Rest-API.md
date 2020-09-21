@@ -54,7 +54,7 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 * Código: `404` (Saída ocorre quando a é invalida ou o bot não foi cadastrado na Zuraaa!)
 ```json
 {
-    "error": "O usuario {id} não foi encontrado."
+    "error": "O usuário {id} não foi encontrado."
 }
 ``` 
 
