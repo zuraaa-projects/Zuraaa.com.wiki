@@ -19,8 +19,10 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 
 ##### Saída:
 * Código: `404` (Saída ocorre quando o usuário da id informada não existe ou não se cadastrou)
-```
-Not Found
+```json
+{
+    "error": "O bot {id} não foi encontrado."
+}
 ``` 
 
 * Código: `200` (Usuário encontrado e dados fornecidos)
@@ -50,8 +52,10 @@ Not Found
 
 ##### Saída:
 * Código: `404` (Saída ocorre quando a é invalida ou o bot não foi cadastrado na Zuraaa!)
-```
-Not Found
+```json
+{
+    "error": "O usuario {id} não foi encontrado."
+}
 ``` 
 
 * Código: `200` (Bot encontrado e dados fornecidos)
