@@ -67,7 +67,7 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 Retorna um Array de [Bots](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Rest-API#pegar-dados-de-um-bot)
 
 #### Pegar dados de um Bot 
-* `GET` https://zuraaa.com/api/bot/{id} 
+* `GET` https://zuraaa.com/api/bots/{id} 
 
 ##### Entradas:
 * URL:
