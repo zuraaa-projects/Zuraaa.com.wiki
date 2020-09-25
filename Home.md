@@ -7,6 +7,7 @@ Aqui você encontra as informações para desenvolver com as ferramentas do [Zur
 
 ### Subprojetos oficiais:
 - [Froot-Wrapper](https://github.com/zuraaa-projects/froot-wrapper.git), wrapper da API do Zuraaa! para JavaScript
+- [Yui](https://github.com/zuraaa-projects/Yui), wrapper da API do Zuraaa! para C#
 
 
 ### Projetos da comunidade:
