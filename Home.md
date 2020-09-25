@@ -5,6 +5,9 @@ Aqui você encontra as informações para desenvolver com as ferramentas do [Zur
 ### Documentação da API:
 - [API Rest](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Rest-API)
 
+### Subprojetos oficiais:
+- [Froot-Wrapper](https://github.com/zuraaa-projects/froot-wrapper.git), wrapper da api do zuraaa! para JavaScript
+
 
 ### Projetos da comunidade:
 - [Verificador de Votos Zuraaa](https://github.com/sayuribotbr/votosZuraaa), permite você obtenha os votos do seu bot a partir da guild do Bots Para Discord (Javascript)
