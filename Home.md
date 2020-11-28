@@ -14,3 +14,5 @@ Aqui você encontra as informações para desenvolver com as ferramentas do [Zur
 - [Async-zuraaa-wrapper](https://github.com/NiumXp/Async-zuraaa-wrapper), simples wrapper para pegar usuario a partir da API do Zuraaa (Python)
 - [zuraaa-vote-checker](https://github.com/uKaigo/zuraaa-vote-checker), um scraping para verificar votos a partir da Guild do Bots Para Discord (Python)
 - [Zuraaa-Dart-Wrapper](https://github.com/fairygloxinia/zuraaa/), Biblioteca para consumir a API REST de https://zuraaa.com/ (Dart)
+Powershell
+- [PSZuraaa](https://github.com/arthurcv/PSZuraaa), Biblioteca para consumir a API REST de Zuraaa em PowerShell
