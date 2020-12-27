@@ -89,7 +89,7 @@ Retorna um Array de [Bots](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Re
 |                    |Type:      |Descrição:                                                 |
 |--------------------|:---------:|:---------------------------------------------------------:|
 | _id| String|Id do usuário (O mesmo da URL)|
-| username|String|Usuário do Bot no Discord|
+| username|String|Nome de Usuário do Bot no Discord|
 | discriminator| String|Tag do usuário no Discord (Ex: #0001)|
 | owner|String|O dono que registrou o bot no Zuraaa!|
 | avatar|String?|Hash do avatar que está sendo exibido no Zuraaa!|
