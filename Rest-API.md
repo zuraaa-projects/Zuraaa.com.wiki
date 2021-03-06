@@ -3,12 +3,12 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 > Os Types marcados com `?` podem vim nulos ou não estar presente
 
 ### Url base da API:
-* https://zuraaa.com/api
+* https://api.zuraaa.com
 
 ### EndPoints:
 
 #### Pegar dados de um usuário 
-* `GET` https://zuraaa.com/api/users/{id} 
+* `GET` https://api.zuraaa.com/users/{id} 
 
 ##### Entradas:
 * URL:
@@ -41,7 +41,7 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 | avatar             | String?   |Hash do avatar do discord que esta sendo exibido no Zuraaa!|
 
 #### Pegar dados de um usuário 
-* `GET` https://zuraaa.com/api/users/{id}/bots
+* `GET` https://api.zuraaa.com/users/{id}/bots
 
 ##### Entradas:
 * URL:
@@ -67,7 +67,7 @@ Na API Rest você poderá obter os dados públicos do Zuraaa!
 Retorna um Array de [Bots](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Rest-API#pegar-dados-de-um-bot)
 
 #### Pegar dados de um Bot 
-* `GET` https://zuraaa.com/api/bots/{id} 
+* `GET` https://api.zuraaa.com/bots/{id} 
 
 ##### Entradas:
 * URL:
