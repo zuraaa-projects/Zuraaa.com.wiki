@@ -9,3 +9,4 @@ Aqui você encontra as informações para desenvolver com as ferramentas do [Zur
 ### Projetos da comunidade:
 - [Verificador de Votos Zuraaa](https://github.com/sayuribotbr/votosZuraaa), permite você obtenha os votos do seu bot a partir da guild do Bots Para Discord (Javascript)
 - [zuraaa-vote-checker](https://github.com/uKaigo/zuraaa-vote-checker), um scraping para verificar votos a partir da Guild do Bots Para Discord (Python)
+- [Zuraaa.js](https://github.com/uKaigo/zuraaa.js), permite você obter dados diretos da api Zuraaa! List de forma assíncrona (Javascript) 
