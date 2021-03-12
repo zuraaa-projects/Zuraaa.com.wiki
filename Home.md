@@ -4,6 +4,7 @@ Aqui você encontra as informações para desenvolver com as ferramentas do [Zur
 
 ### Documentação da API:
 - [API Rest](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Rest-API)
+- [Webhook](https://github.com/zuraaa-projects/Zuraaa.com/wiki/Votos-Webhook)
 
 
 ### Projetos da comunidade:
