@@ -1,1 +1,1 @@
-Se precisar, adoraríamos atender no nosso [Discord](https://zuraaa.com/discord)! | Zuraaa! © 2020, Todos direitos reservados.
+Se precisar, adoraríamos atender no nosso [Discord](https://zuraaa.com/discord)! | Zuraaa! © 2021, Todos direitos reservados.
