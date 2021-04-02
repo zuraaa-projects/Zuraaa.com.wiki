@@ -1,8 +1,9 @@
-No campo `WebHook` do formulário, você tem 2 opções.
+No campo `Webhook` do formulário, você tem 2 opções.
 
-## Discord
-A opção Discord, significa que é um WebHook formatado para usar no Discord.
-Você pega o URL de um WebHook do Discord e coloca lá, então irá receber a mensagem no canal do WebHook ao votar.
+## Discord/Guilded
+A opção Discord/Guilded, significa que é um Webhook formatado para usar no Discord ou no Guilded, que também tem suporte.
+O URL é fornecido pelo Discord ou pelo Guilded na parte de `Webhooks`, você só deve copiar o URL e colar no devido campo.
+
 
 ## Servidor próprio
 Nessa opção você coloca o link para o seu servidor, que será chamado.
